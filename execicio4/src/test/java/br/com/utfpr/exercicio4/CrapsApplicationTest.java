@@ -1,4 +1,4 @@
-package com.br.utfpr.exercicio4;
+package br.com.utfpr.exercicio4;
 
 import static org.junit.Assert.assertTrue;
 
@@ -7,7 +7,7 @@ import org.junit.Test;
 /**
  * Unit test for simple App.
  */
-public class AppTest 
+public class CrapsApplicationTest
 {
     /**
      * Rigorous Test :-)
