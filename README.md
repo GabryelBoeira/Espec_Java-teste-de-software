@@ -16,6 +16,6 @@ Disciplina de boas praticas e implementação de Teste de Software automatizados
 		- Caso o cargo seja TESTADOR, o funcionário terá desconto de 25% caso o salário seja maior ou igual que 2.000,00, ou apenas 15% caso o salário seja menor que isso.
 		- Caso o cargo seja GERENTE, o funcionário terá desconto de 30% caso o salário seja maior ou igual que 5.000,00, ou apenas 20% caso o salário seja menor que isso.
 
-[exercicio 4](https://github.com/GabryelBoeira/espec_java_testes/tree/main/execicio4) Utilizacao do JUnit com o uso de Mocks com o Mockito para testes do Jogo Craps, seguindo material de apoio para implementação.
+[exercicio 4](https://github.com/GabryelBoeira/espec_java_testes/tree/main/execicio4): Utilizacao do JUnit com o uso de Mocks com o Mockito para testes do Jogo Craps, seguindo material de apoio para implementação.
 
-[exercicio 5]() Usando JUnit para automatizar os testes do programa que gera um número aleatório em um intervalo, programa com sua base disponibilizada pelo professor.
+[exercicio 5](https://github.com/GabryelBoeira/espec_java_testes/tree/main/exercicio5): Usando JUnit para automatizar os testes do programa que gera um número aleatório em um intervalo, programa com sua base disponibilizada pelo professor.
