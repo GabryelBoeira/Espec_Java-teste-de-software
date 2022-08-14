@@ -1,4 +1,4 @@
-<h1 align="center"> Teste de Software em Java </h1>
+<h1 align="center"> Disciplina de Teste de Software em Java - Especialização em Tecnologia Java UTFPR </h1>
 
 ### Sobre a disciplina :
 
